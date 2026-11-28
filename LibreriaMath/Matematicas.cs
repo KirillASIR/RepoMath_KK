@@ -5,7 +5,6 @@
         if (n <= 1) return n;
         return Fibonacci(n - 1) + Fibonacci(n - 2);
     }
-    /*Obtiene el máximo común divisor de dos números de forma recursiva, siendo a > b*/
     public static int MaximoComunDivisor(int a, int b)
     {
         if (b == 0) return a;
